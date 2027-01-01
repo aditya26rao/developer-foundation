@@ -36,8 +36,8 @@ It works like the phonebook of the internet.
 ![alt text](image-3.png)
 
 1. The user enters a domain name (e.g., `google.com`) in the browser.
-2. The browser checks whether the IP address is already available in its cache.
-3. If it is not available, the request goes to a DNS resolver.
+2. The browser checks whether the IP address is already availabel in its cache.
+3. If it is not availabel, the request goes to a DNS resolver.
 4. The DNS resolver finds the IP address associated with the domain name.
 5. The IP address is returned to the client.
 6. The client uses that IP address to connect to the server.

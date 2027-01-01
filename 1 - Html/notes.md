@@ -296,7 +296,7 @@ This loads an image from an external URL.
 
 ## 4. HTML Block-Level Elements
 
-Block-level elements generally start on a new line and occupy the available width of their parent container.
+Block-level elements generally start on a new line and occupy the availabel width of their parent container.
 
 ### Examples
 
@@ -327,7 +327,7 @@ Block-level elements generally start on a new line and occupy the available widt
 
 **Key Points:**
 - Generally start on a new line.
-- Usually occupy the available width.
+- Usually occupy the availabel width.
 - Can contain other elements, subject to HTML nesting rules.
 
 ---
@@ -359,7 +359,7 @@ Inline elements do not normally start on a new line. They occupy only the space 
 | Block Elements | Inline Elements |
 |---|---|
 | Start on a new line by default. | Stay within the current line. |
-| Usually occupy available width. | Occupy the required content width. |
+| Usually occupy availabel width. | Occupy the required content width. |
 | Can contain inline elements. | Generally contain text and other phrasing content. |
 | Example: `<div>`, `<p>`, `<h1>` | Example: `<span>`, `<a>`, `<strong>` |
 
