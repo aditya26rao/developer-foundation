@@ -606,3 +606,47 @@ Note: `!important`, cascade layers, inheritance, and other cascade rules can cha
 - Inline styles override normal stylesheet declarations for the same property.
 
 ---
+
+DOM 
+
+![alt text](image-1.png)
+
+
+# **CSS Selectors (12 Types)**
+
+1. **Universal Selector** – `*`
+2. **Element Selector** – `p`
+3. **Class Selector** – `.class`
+4. **ID Selector** – `#id`
+5. **Grouping Selector** – `h1, p`
+6. **Descendant Selector** – `div p`
+7. **Child Selector** – `div > p`
+8. **Adjacent Sibling Selector** – `div + p`
+9. **General Sibling Selector** – `div ~ p`
+10. **Attribute Selector** – `[type="text"]`
+11. **Pseudo-class Selector** – `:hover`
+12. **Pseudo-element Selector** – `::before`
+
+# **Box Model –&#x20;**`box-sizing`**&#x20;(2 Values)**
+
+1\. `content-box`**&#x20;(Default):** The specified width and height apply only to the content. Padding and border are added to the total size.
+
+2\. `border-box`**:** The specified width and height include content, padding, and border.
+
+**Note:** Margin is excluded in both values.
+
+
+# ::after and ::before
+- ::before – Inserts generated content before an element's content.
+- ::after – Inserts generated content after an element's content.
+
+```css
+h1::before {
+    content: "★ ";
+}
+
+h1::after {
+    content: " ★";
+}
+
+```

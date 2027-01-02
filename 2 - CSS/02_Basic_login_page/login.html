@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login page</title>
+
+    <style>
+      body {
+        background-color: black;
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family:
+          "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Verdana, sans-serif;
+      }
+
+      .card {
+        background-color: white;
+        border-radius: 8px;
+        padding: 20px;
+        width: 300px;
+      }
+
+      h2 {
+        color: #1a1a1a;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+      }
+
+      input {
+        margin-bottom: 15px;
+        padding: 10px;
+        border: solid 1px black;
+        border-radius: 10px;
+      }
+      button {
+        padding: 10px;
+        border-radius: 8px;
+        background-color: skyblue;
+      }
+
+      button:hover{
+        background-color: blue;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>Login</h2>
+      <form>
+        <label for="username"
+          >Username
+          <input type="text" id="username" placeholder="Enter your username" />
+        </label>
+
+        <label for="password"
+          >Password
+          <input
+            type="password"
+            name=""
+            id="password"
+            placeholder="Enter your password"
+          />
+        </label>
+        <button type="button">Login</button>
+      </form>
+    </div>
+  </body>
+</html>

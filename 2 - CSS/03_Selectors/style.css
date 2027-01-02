@@ -1,0 +1,81 @@
+/* 1. Universal Selector */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Type Selector */
+p {
+  font-size: 16px;
+  margin: 10px 20px 10px 20px;
+  padding: 1px 2px;
+}
+
+/* 3. Class Selector*/
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 4. Id Selector */
+#main-title {
+  background-color: #ff2a31;
+  padding: 30px;
+  color: white;
+}
+
+/* 5. Attribute Selector */
+input[type="text"] {
+  border: solid 8px #2afff8;
+}
+
+/* 6. Descendant Selector */
+div h3 p {
+  background-color: blueviolet;
+  font-style: italic;
+  padding: 20px;
+}
+
+/* 7. Child Selector */
+div > p {
+  background-color: orange;
+}
+
+section > p {
+  background-color: chartreuse;
+}
+
+/* 8. Adjacent Sibiling Selector */
+h1 + p {
+  background-color: magenta;
+}
+
+/* 9. General Sibiling Selecor */
+h2 ~ p {
+  color: red;
+}
+
+/* 10. Pseudo Class Selector */
+a:hover {
+  background-color: cadetblue;
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+  transition: ease-in-out 1.8s;
+}
+
+/* 11.Pseudo Element Selector */
+p::first-letter {
+  font-size: 32px;
+}
+
+/* 12. Grouping Selector */
+div,
+h3,
+p {
+  font-style: italic;
+  padding: 10px;
+  background-color: violet;
+}

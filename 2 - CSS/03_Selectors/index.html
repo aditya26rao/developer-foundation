@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selector Practice</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- 1. Universal Selector -->
+    <h1 id="main-title">CSS Selector Practice</h1>
+
+    <!-- 2. Type Selector -->
+    <h2>Element and Class Selectors</h2>
+    <p class="text">First paragraph</p>
+    <p class="text">Second paragraph</p>
+    <p>Third paragraph</p>
+
+    <!-- 3. Class Selector -->
+    <div class="container">
+        <p>Container paragraph</p>
+    </div>
+
+    <!-- 4. ID Selector -->
+    <!-- Applied to the main heading above -->
+
+    <!-- 5. Attribute Selector -->
+    <h2>Attribute Selector</h2>
+    <input type="text" placeholder="Username">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <!-- 6. Descendant Selector: div h3 p -->
+    <h2>Descendant Selector</h2>
+    <div>
+        <h3>
+            Nested Heading
+            <p>Paragraph inside h3</p>
+        </h3>
+    </div>
+
+    <!-- 7. Child Selector: div > p -->
+    <h2>Child Selector</h2>
+    <div>
+        <p>Direct child paragraph</p>
+        <section>
+            <p>Nested paragraph inside section</p>
+        </section>
+    </div>
+
+    <!-- 8. Adjacent Sibling Selector: h1 + p -->
+    <h2>Adjacent Sibling Selector</h2>
+    <h1>Reference Heading</h1>
+    <p>Immediately adjacent paragraph</p>
+    <p>Second paragraph</p>
+
+    <!-- 9. General Sibling Selector: h2 ~ p -->
+    <h2>General Sibling Selector</h2>
+    <p>First sibling paragraph</p>
+    <section>
+        <p>Paragraph inside section (not a sibling of h2)</p>
+    </section>
+    <p>Another sibling paragraph</p>
+
+    <!-- 10. Pseudo-class Selector -->
+    <h2>Pseudo-class Selector</h2>
+    <button>Hover over me</button>
+    <a href="#main-title">Click this link</a>
+
+    <!-- 11. Pseudo-element Selector -->
+    <h2>Pseudo-element Selector</h2>
+    <p class="description">
+        Practice pseudo-elements on this paragraph.
+    </p>
+
+    <!-- 12. Grouping Selector -->
+    <h2>Grouping Selector</h2>
+    <div>Grouping selector example</div>
+    <h3>Grouped heading</h3>
+    <p>Grouped paragraph</p>
+
+</body>
+</html>
+
+
+
