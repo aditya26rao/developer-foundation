@@ -650,3 +650,15 @@ h1::after {
 }
 
 ```
+
+# Flexbox
+- Main axis: Default direction is left to right (row).
+- Cross axis: Perpendicular to the main axis (top to bottom).
+
+```css
+flex-direction   Main axis      Cross axis
+row (default)    Left → Right   Top → Bottom
+row-reverse      Right → Left   Top → Bottom
+column           Top → Bottom   Left → Right
+column-reverse    Bottom → Top  Left → Right
+```
